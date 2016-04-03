@@ -5,4 +5,4 @@ Main Screen beinhaltet zwei Bereiche (wenn die Bildschirmgröße zulässt, aufs 
 
 Beim Klick in den Raum links (Main Ansicht) öffnet sich die detaillierte Ansicht (Raum-Details-Ansicht) rechts.
 
-Von der Raum-Details-Ansicht kann man die Kinder einfach in die räume in Main Ansicht ziehen.
+Von der Raum-Details-Ansicht kann man die Kinder einfach in die Räume in Main Ansicht ziehen. Alternativ kann man auf das Kind den Finger halten, dann öffnet sich das Kontext-Menü, wo man die Kinder in die anderen Räume schieben kann. Aufs Handy ist es das einziges Weg, die Kinder zu bewegen, weil die Raum-Details-Ansicht sich in eigenem Fenster öffnet und Main-Ansicht nicht sichtbar wird.
