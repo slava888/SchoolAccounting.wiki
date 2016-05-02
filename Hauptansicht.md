@@ -3,7 +3,7 @@ Das App erlaubt die Buchhaltung, in welchem Raum sich die Kinder befinden und di
 Das App hat zwei unterschiedliche Main-Layouts, eins für ein Tablet und eins für kleinere Displays, zum Beispiel auf Handy.
 
 Main-Layout auf Tablet:
-<Picture>
+![Main-Layout](https://cloud.githubusercontent.com/assets/3247677/14965427/af517ff2-10ad-11e6-8c7c-8af81d907aa1.png)
 
 Aufs Handy ist jeweils eine linke oder Rechte Hälfte sichtbar.
 
